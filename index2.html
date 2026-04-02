@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NailTech Gas detection System</title>
+    <link rel="stylesheet" href="style.css">
+    
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  </head>
+
+  <body>
+    <div class="user-icon">
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/847/847969.png"
+        alt="User"
+      />
+    </div>
+
+    <div class="menu">
+      <h1>Nail Tech</h1>
+    </div>
+
+    <div class="container" id="loginSection">
+      <h1>Welcome</h1>
+      <div class="card">
+        <input type="text" id="username" placeholder="Username" /><br />
+        <input type="password" id="password" placeholder="Password" /><br />
+        <button onclick="login()">Login</button>
+        <button onclick="SignUp()">Sign Up</button>
+        <p id="loginMsg"></p>
+      </div>
+    </div>
+
+    <div class="container" id="dashboard">
+      <h1>Gas Detection System</h1>
+
+      <div class="card">
+        <h2>Gas level</h2>
+        <p id="gasValue">-- ppm</p>
+        <p id="status">Status: Unknown</p>
+        <button onclick="checkGas()">Check Gas</button>
+      </div>
+
+      <canvas id="gasChart" width="400" height="200"></canvas>
+    </div>
+    <script src="script.js"></script>
+
+  </body>
+</html>
